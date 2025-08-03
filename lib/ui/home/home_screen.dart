@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:news_app_sun_c15/ui/home/category_details/category_details.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -12,6 +13,8 @@ class HomeScreen extends StatelessWidget {
           style: Theme.of(context).textTheme.headlineLarge,
         ),
       ),
+      body: CategoryDetails(),
     );
   }
 }
+
