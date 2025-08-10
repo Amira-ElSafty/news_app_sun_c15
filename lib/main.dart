@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:news_app_sun_c15/ui/home/home_screen.dart';
 import 'package:news_app_sun_c15/utils/app_routes.dart';
+
 import 'utils/app_theme.dart';
 
 void main() {
@@ -21,7 +22,7 @@ class MyApp extends StatelessWidget {
       },
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.dark,
+      themeMode: ThemeMode.light,
     );
   }
 }

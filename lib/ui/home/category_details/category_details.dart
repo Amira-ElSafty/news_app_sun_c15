@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:news_app_sun_c15/api/api_manager.dart';
 import 'package:news_app_sun_c15/model/SourceResponse.dart';
+import 'package:news_app_sun_c15/model/category.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/Sources/source_tab_widget.dart';
 import 'package:news_app_sun_c15/utils/app_colors.dart';
 
 class CategoryDetails extends StatefulWidget {
-  const CategoryDetails({super.key});
+  Category category;
+
+  CategoryDetails({super.key, required this.category});
 
   @override
   State<CategoryDetails> createState() => _CategoryDetailsState();
@@ -15,7 +18,7 @@ class _CategoryDetailsState extends State<CategoryDetails> {
   @override
   Widget build(BuildContext context) {
     return FutureBuilder<SourceResponse?>(
-      future: ApiManager.getSources(),
+      future: ApiManager.getSources(widget.category.id),
       builder: (context, snapshot) {
         //todo: loading
         if (snapshot.connectionState == ConnectionState.waiting) {
@@ -37,7 +40,7 @@ class _CategoryDetailsState extends State<CategoryDetails> {
                   style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.greyColor),
                   onPressed: () {
-                    ApiManager.getSources();
+                    ApiManager.getSources(widget.category.id);
                     setState(() {});
                   },
                   child: Text(
@@ -60,7 +63,7 @@ class _CategoryDetailsState extends State<CategoryDetails> {
                   style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.greyColor),
                   onPressed: () {
-                    ApiManager.getSources();
+                    ApiManager.getSources(widget.category.id);
                     setState(() {});
                   },
                   child: Text(
