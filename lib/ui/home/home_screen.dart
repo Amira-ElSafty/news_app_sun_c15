@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:news_app_sun_c15/model/category.dart';
-import 'package:news_app_sun_c15/ui/home/category_details/category_details.dart';
+import 'package:news_app_sun_c15/ui/home/category_details/sources_details.dart';
 import 'package:news_app_sun_c15/ui/home/category_fragment/category_fragment.dart';
 import 'package:news_app_sun_c15/ui/home/drawer/home_drawer.dart';
 
@@ -30,7 +30,7 @@ class _HomeScreenState extends State<HomeScreen> {
           ? CategoryFragment(
               onCategoryItemClick: onCategoryItemClick,
             )
-          : CategoryDetails(
+          : SourceDetails(
               category: selectedCategory!,
             ),
     );
