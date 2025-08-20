@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:news_app_sun_c15/di/di.dart';
 import 'package:news_app_sun_c15/model/category.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/Sources/source_tab_widget.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/cubit/sources_states.dart';
@@ -16,7 +17,8 @@ class SourceDetails extends StatefulWidget {
 }
 
 class _SourceDetailsState extends State<SourceDetails> {
-  SourcesViewModel viewModel = SourcesViewModel();
+  SourcesViewModel viewModel =
+      SourcesViewModel(sourceRepository: injectSourceRepository());
 
   @override
   void initState() {

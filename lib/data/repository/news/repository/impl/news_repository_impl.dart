@@ -1,0 +1,15 @@
+import 'package:news_app_sun_c15/data/repository/news/data_sources/remote/news_remote_data_source.dart';
+import 'package:news_app_sun_c15/data/repository/news/repository/news_repository.dart';
+import 'package:news_app_sun_c15/model/NewsResponse.dart';
+
+//todo:  news repository => impl
+class NewsRepositoryImpl implements NewsRepository {
+  NewsRemoteDataSource remoteDataSource;
+
+  NewsRepositoryImpl({required this.remoteDataSource});
+
+  @override
+  Future<NewsResponse?> getNewsBySourceId(String sourceId) {
+    return remoteDataSource.getNewsBySourceId(sourceId);
+  }
+}
