@@ -1,7 +1,9 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:injectable/injectable.dart';
 import 'package:news_app_sun_c15/data/repository/news/repository/news_repository.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/News/cubit/news_states.dart';
 
+@injectable
 class NewsViewModel extends Cubit<NewsStates> {
   NewsRepository newsRepository;
 

@@ -7,6 +7,7 @@ import 'package:news_app_sun_c15/utils/app_routes.dart';
 import 'package:news_app_sun_c15/utils/my_bloc_observer.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'di/di_injectable.dart';
 import 'utils/app_theme.dart';
 
 void main() async {
@@ -16,6 +17,7 @@ void main() async {
   Hive.init(documentDirectory.path);
   Hive.registerAdapter(SourceResponseAdapter());
   Hive.registerAdapter(SourceAdapter());
+  configureDependencies();
   runApp(const MyApp());
 }
 

@@ -1,10 +1,12 @@
 import 'package:connectivity_plus/connectivity_plus.dart';
+import 'package:injectable/injectable.dart';
 import 'package:news_app_sun_c15/data/repository/sources/data_sources/local/source_local_data_source.dart';
 import 'package:news_app_sun_c15/data/repository/sources/data_sources/remote/source_remote_data_source.dart';
 import 'package:news_app_sun_c15/data/repository/sources/repository/source_repository.dart';
 import 'package:news_app_sun_c15/model/SourceResponse.dart';
 
 //todo: source repository => impl
+@Injectable(as: SourceRepository)
 class SourceRepositoryImpl implements SourceRepository {
   SourceRemoteDataSource remoteDataSource;
   SourceLocalDataSource localDataSource;

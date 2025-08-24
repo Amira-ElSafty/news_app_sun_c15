@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:news_app_sun_c15/di/di.dart';
+import 'package:news_app_sun_c15/di/di_injectable.dart';
 import 'package:news_app_sun_c15/model/SourceResponse.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/News/cubit/news_states.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/News/cubit/news_view_model.dart';
@@ -17,8 +17,7 @@ class NewsWidget extends StatefulWidget {
 }
 
 class _NewsWidgetState extends State<NewsWidget> {
-  NewsViewModel viewModel =
-      NewsViewModel(newsRepository: injectNewsRepository());
+  NewsViewModel viewModel = getIt<NewsViewModel>();
 
   @override
   void initState() {

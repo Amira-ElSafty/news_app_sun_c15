@@ -1,21 +1,23 @@
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
+import 'package:injectable/injectable.dart';
 import 'package:news_app_sun_c15/api/api_constants.dart';
 import 'package:news_app_sun_c15/api/end_points.dart';
 import 'package:news_app_sun_c15/model/NewsResponse.dart';
 import 'package:news_app_sun_c15/model/SourceResponse.dart';
 
+@singleton
 class ApiManager {
-  static ApiManager? _instance; // null , ApiManager
-
-  //todo: private constructor
-  ApiManager._();
-
-  static ApiManager getInstance() {
-    _instance ??= ApiManager._();
-    return _instance!;
-  }
+  // static ApiManager? _instance; // null , ApiManager
+  //
+  // //todo: private constructor
+  // ApiManager._();
+  //
+  // static ApiManager getInstance() {
+  //   _instance ??= ApiManager._();
+  //   return _instance!;
+  // }
 
   /*
   https://newsapi.org/v2/top-headlines/sources?apiKey=500c5a4f9b244f3db92a47f436f1819e

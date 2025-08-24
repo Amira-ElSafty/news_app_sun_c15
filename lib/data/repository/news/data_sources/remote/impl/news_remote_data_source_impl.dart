@@ -1,8 +1,10 @@
+import 'package:injectable/injectable.dart';
 import 'package:news_app_sun_c15/api/api_manager.dart';
 import 'package:news_app_sun_c15/data/repository/news/data_sources/remote/news_remote_data_source.dart';
 import 'package:news_app_sun_c15/model/NewsResponse.dart';
 
 //todo:  news remote ds => impl
+@Injectable(as: NewsRemoteDataSource)
 class NewsRemoteDataSourceImpl implements NewsRemoteDataSource {
   ApiManager apiManager;
 
