@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:news_app_sun_c15/model/SourceResponse.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/News/news_widget.dart';
 import 'package:news_app_sun_c15/ui/home/category_details/Sources/source_name.dart';
 import 'package:news_app_sun_c15/utils/app_colors.dart';
+
+import '../../../../model/response/source.dart';
 
 class SourceTabWidget extends StatefulWidget {
   List<Source> sourcesList;

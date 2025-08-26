@@ -39,6 +39,11 @@ dependencies:
   google_fonts: ^6.2.1
   http: ^1.4.0
   cached_network_image: ^3.4.1
+  retrofit: ^4.5.0
+  logger: ^2.6.0
+  json_annotation: ^4.9.0
+  pretty_dio_logger: ^1.4.0
+
 
 dev_dependencies:
   flutter_test:
@@ -50,6 +55,9 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^4.0.0
+  retrofit_generator: ^9.1.5
+  build_runner: ^2.4.13
+  json_serializable: ^6.9.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

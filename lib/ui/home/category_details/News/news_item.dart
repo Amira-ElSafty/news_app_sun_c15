@@ -1,7 +1,8 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:news_app_sun_c15/model/NewsResponse.dart';
 import 'package:news_app_sun_c15/utils/app_colors.dart';
+
+import '../../../../model/response/news.dart';
 
 class NewsItem extends StatelessWidget {
   News news;

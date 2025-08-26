@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:news_app_sun_c15/model/SourceResponse.dart';
+
+import '../../../../model/response/source.dart';
 
 class SourceName extends StatelessWidget {
   Source source;
